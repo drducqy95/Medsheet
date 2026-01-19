@@ -1,0 +1,38 @@
+{
+    "project_name": "MedSheet",
+    "version": "0.1.0",
+    "last_updated": "2026-01-19T16:00:00Z",
+    "status": "ACTIVE",
+    "milestones": [
+        {
+            "id": "M1",
+            "name": "Project Initialization",
+            "status": "COMPLETED",
+            "tasks": [
+                {
+                    "id": "T1",
+                    "name": "Setup Vite React",
+                    "status": "COMPLETED"
+                },
+                {
+                    "id": "T2",
+                    "name": "Basic UI",
+                    "status": "COMPLETED"
+                }
+            ]
+        },
+        {
+            "id": "M2",
+            "name": "Refactoring",
+            "status": "IN_PROGRESS",
+            "tasks": [
+                {
+                    "id": "T1",
+                    "name": "Initial Code Audit",
+                    "status": "IN_PROGRESS"
+                }
+            ]
+        }
+    ],
+    "current_milestone": "M2"
+}

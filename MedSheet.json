@@ -1,0 +1,9 @@
+{
+    "project_name": "MedSheet",
+    "description": "MedSheet Pro - Hệ thống nhập liệu Y khoa Thông minh. Ứng dụng hỗ trợ nhập liệu y khoa chuyên nghiệp, tự động phân loại dữ liệu siêu âm vào các trang tính dựa trên chỉ định và giới tính của bệnh nhân, hỗ trợ trích xuất thông tin bằng AI.",
+    "tech_stack": {
+        "frontend": "React 19, Vite",
+        "language": "TypeScript"
+    },
+    "root_dir": "d:/APP/MedSheet"
+}

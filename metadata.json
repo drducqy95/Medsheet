@@ -1,0 +1,5 @@
+{
+  "name": "MedSheet Pro - Hệ thống nhập liệu Y khoa Thông minh",
+  "description": "Ứng dụng hỗ trợ nhập liệu y khoa chuyên nghiệp, tự động phân loại dữ liệu siêu âm vào các trang tính dựa trên chỉ định và giới tính của bệnh nhân.",
+  "requestFramePermissions": []
+}
